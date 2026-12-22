@@ -44,4 +44,4 @@ func main() {
 -->
 
 ## Nếu Bạn Muốn Liên Lạc Với Tôi:
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">](mailto:polarisdp@gmail.com)
+[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">](mailto:polarisdp@gmail.com)[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01756075b43e3cc2a1)
